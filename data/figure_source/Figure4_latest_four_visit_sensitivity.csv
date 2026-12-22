@@ -1,0 +1,5 @@
+family,n_units,holm_p_lt_0_05_units,adjustment
+ds2_12M,112,0,Holm across 448 retained units; Taiwan 6-month family omitted
+ds3_3M,112,0,Holm across 448 retained units; Taiwan 6-month family omitted
+ds4_post,112,0,Holm across 448 retained units; Taiwan 6-month family omitted
+mao_1M,112,1,Holm across 448 retained units; Taiwan 6-month family omitted

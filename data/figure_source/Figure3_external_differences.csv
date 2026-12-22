@@ -1,0 +1,6 @@
+setting,n_treatment_control,delta_k_minus_zero,delta_k_minus_zero_lo,delta_k_minus_zero_hi,delta_k_minus_identity,delta_k_minus_identity_lo,delta_k_minus_identity_hi,interval_available,source
+GutBugs,32/37,-0.0705394179079776,-0.180379270830883,0.0905589514700345,-0.0170014031196498,-0.139086163941801,-0.00188525178604794,True,1000 paired subject-bootstrap resamples
+Finland · primary descriptive,8/2,-0.0296235770855806,nan,nan,-0.0506442572866389,nan,nan,False,low pair support; descriptive only
+Finland · all-post sensitivity,8/2,0.0572917915840439,nan,nan,-0.0941749822442634,nan,nan,False,sensitivity; descriptive only
+PREVENT TD,70/29,-0.00882216994140378,-0.0563597837977396,0.0514551570026908,-0.0340712665506216,-0.0675593243169744,-0.0177425699410611,True,PRJNA945408 V1/V2; two active doses collapsed
+Wastyk · k=0.683,14/16,0.0414034601578886,-0.0487689262405835,0.171800477259446,-0.0695105750381918,-0.140941364746446,-0.0207808193484048,True,observed week −2/week 10 pairs; no placebo arm

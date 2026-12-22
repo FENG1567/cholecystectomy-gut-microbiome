@@ -1,0 +1,4 @@
+cohort,treatment_arm,comparator_arm,pre_visit,post_visit,paired_treatment,paired_comparator,post_n_treatment,post_n_comparator,species_units,nonzero_dx,dx_zero,dx_nonfinite
+ZhangYF_2020,Berberine,Placebo,D0,D84,85,96,85,96,135,135,0,0
+ZhangXY_2021,Acarbose,Vlidagliptin,D0,D168,42,40,42,40,135,135,0,0
+GuYY_2017,Acarbose,Glipizide,D0,D90,51,43,51,43,135,135,0,0

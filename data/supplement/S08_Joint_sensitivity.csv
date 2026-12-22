@@ -1,0 +1,5 @@
+condition,clr_reference_bins,family_panel_cells,bootstrap_draws,seed,joint_maxT_critical,signed_intervals_excluding_zero_full_panel,T2_frozen_target_cells_present,T2_target_signed_intervals_excluding_zero,overlap_with_primary_signed_hits,primary_signed_hits_lost,new_signed_hits_vs_primary,common_T2_target_cells_vs_primary,Megamonas_cells_present,Megamonas_signed_intervals_excluding_zero
+112bin_pseudo0.5_existing_primary,112,560,5000,20261210,6.01105455631543,13,100,13,,,,,,
+112bin_pseudo0.1,112,560,5000,20261210,6.563772632081419,7,100,7,7.0,6.0,0.0,100.0,5.0,3.0
+112bin_pseudo1.0,112,560,5000,20261210,5.788998277587873,14,100,14,13.0,0.0,1.0,100.0,5.0,3.0
+111named_pseudo0.5,111,555,5000,20261210,5.993767132292773,13,95,13,13.0,0.0,0.0,95.0,5.0,3.0

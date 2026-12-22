@@ -1,0 +1,7 @@
+Cohort and visit,Pairs,Signed gap,Absolute reduction,Direction match,Fixed point excluded,Fixed bound excluded
+"Taiwan, 6 months",10,5/20,0/20,5/18,9/18,7/18
+"Taiwan, 12 months",10,2/20,0/20,5/18,3/18,1/18
+"Ajou, 3 months",21,1/20,1/20,7/18,9/18,1/18
+"Russia, 1–3 days",28,4/20,1/20,8/18,17/18,6/18
+"Mao, 1 month",45,1/20,1/20,11/18,10/18,2/18
+All paired visits,114 observations,13/100,3/100,36/90,48/90,17/90

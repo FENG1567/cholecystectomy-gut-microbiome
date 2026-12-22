@@ -1,0 +1,141 @@
+cohort_visit,arm_or_design,genus,n_participants,detect_first,detect_last,detect_both,detect_either
+ds1_discovery,PC,[Ruminococcus]_gnavus_group,52,51,,,
+ds1_discovery,HC,[Ruminococcus]_gnavus_group,52,23,,,
+ds1_discovery,PC,Megamonas,52,51,,,
+ds1_discovery,HC,Megamonas,52,11,,,
+ds1_discovery,PC,Lactobacillus,52,50,,,
+ds1_discovery,HC,Lactobacillus,52,25,,,
+ds1_discovery,PC,Megasphaera,52,48,,,
+ds1_discovery,HC,Megasphaera,52,18,,,
+ds1_discovery,PC,Akkermansia,52,48,,,
+ds1_discovery,HC,Akkermansia,52,26,,,
+ds1_discovery,PC,unassigned,52,52,,,
+ds1_discovery,HC,unassigned,52,52,,,
+ds1_discovery,PC,Phascolarctobacterium,52,51,,,
+ds1_discovery,HC,Phascolarctobacterium,52,37,,,
+ds1_discovery,PC,Veillonella,52,49,,,
+ds1_discovery,HC,Veillonella,52,33,,,
+ds1_discovery,PC,UCG-009,52,5,,,
+ds1_discovery,HC,UCG-009,52,7,,,
+ds1_discovery,PC,Fenollaria,52,4,,,
+ds1_discovery,HC,Fenollaria,52,7,,,
+ds1_discovery,PC,Howardella,52,4,,,
+ds1_discovery,HC,Howardella,52,5,,,
+ds1_discovery,PC,Cloacibacillus,52,4,,,
+ds1_discovery,HC,Cloacibacillus,52,4,,,
+ds1_discovery,PC,Prevotella,52,52,,,
+ds1_discovery,HC,Prevotella,52,34,,,
+ds1_discovery,PC,Peptostreptococcus,52,4,,,
+ds1_discovery,HC,Peptostreptococcus,52,1,,,
+ds1_discovery,PC,Eisenbergiella,52,4,,,
+ds1_discovery,HC,Eisenbergiella,52,4,,,
+ds1_discovery,PC,Fournierella,52,7,,,
+ds1_discovery,HC,Fournierella,52,8,,,
+ds1_discovery,PC,Sellimonas,52,9,,,
+ds1_discovery,HC,Sellimonas,52,7,,,
+ds1_discovery,PC,Catenibacterium,52,7,,,
+ds1_discovery,HC,Catenibacterium,52,3,,,
+ds1_discovery,PC,Peptococcus,52,12,,,
+ds1_discovery,HC,Peptococcus,52,11,,,
+ds1_discovery,PC,Enterobacter,52,18,,,
+ds1_discovery,HC,Enterobacter,52,18,,,
+ds2_6M,complete pairs,[Ruminococcus]_gnavus_group,10,8,7.0,5.0,10.0
+ds2_6M,complete pairs,Megamonas,10,4,4.0,2.0,6.0
+ds2_6M,complete pairs,Lactobacillus,10,9,1.0,1.0,9.0
+ds2_6M,complete pairs,Megasphaera,10,2,2.0,0.0,4.0
+ds2_6M,complete pairs,Akkermansia,10,1,0.0,0.0,1.0
+ds2_6M,complete pairs,unassigned,10,10,9.0,9.0,10.0
+ds2_6M,complete pairs,Phascolarctobacterium,10,10,8.0,8.0,10.0
+ds2_6M,complete pairs,Veillonella,10,5,1.0,1.0,5.0
+ds2_6M,complete pairs,UCG-009,10,2,2.0,0.0,4.0
+ds2_6M,complete pairs,Fenollaria,10,1,0.0,0.0,1.0
+ds2_6M,complete pairs,Howardella,10,0,1.0,0.0,1.0
+ds2_6M,complete pairs,Cloacibacillus,10,0,0.0,0.0,0.0
+ds2_6M,complete pairs,Prevotella,10,10,10.0,10.0,10.0
+ds2_6M,complete pairs,Peptostreptococcus,10,0,1.0,0.0,1.0
+ds2_6M,complete pairs,Eisenbergiella,10,2,0.0,0.0,2.0
+ds2_6M,complete pairs,Fournierella,10,1,0.0,0.0,1.0
+ds2_6M,complete pairs,Sellimonas,10,2,3.0,2.0,3.0
+ds2_6M,complete pairs,Catenibacterium,10,4,4.0,3.0,5.0
+ds2_6M,complete pairs,Peptococcus,10,0,0.0,0.0,0.0
+ds2_6M,complete pairs,Enterobacter,10,3,6.0,2.0,7.0
+ds2_12M,complete pairs,[Ruminococcus]_gnavus_group,10,8,7.0,7.0,8.0
+ds2_12M,complete pairs,Megamonas,10,4,1.0,0.0,5.0
+ds2_12M,complete pairs,Lactobacillus,10,9,2.0,2.0,9.0
+ds2_12M,complete pairs,Megasphaera,10,2,4.0,1.0,5.0
+ds2_12M,complete pairs,Akkermansia,10,1,3.0,1.0,3.0
+ds2_12M,complete pairs,unassigned,10,10,10.0,10.0,10.0
+ds2_12M,complete pairs,Phascolarctobacterium,10,10,9.0,9.0,10.0
+ds2_12M,complete pairs,Veillonella,10,5,3.0,2.0,6.0
+ds2_12M,complete pairs,UCG-009,10,2,2.0,1.0,3.0
+ds2_12M,complete pairs,Fenollaria,10,1,1.0,1.0,1.0
+ds2_12M,complete pairs,Howardella,10,0,1.0,0.0,1.0
+ds2_12M,complete pairs,Cloacibacillus,10,0,3.0,0.0,3.0
+ds2_12M,complete pairs,Prevotella,10,10,7.0,7.0,10.0
+ds2_12M,complete pairs,Peptostreptococcus,10,0,0.0,0.0,0.0
+ds2_12M,complete pairs,Eisenbergiella,10,2,0.0,0.0,2.0
+ds2_12M,complete pairs,Fournierella,10,1,0.0,0.0,1.0
+ds2_12M,complete pairs,Sellimonas,10,2,1.0,1.0,2.0
+ds2_12M,complete pairs,Catenibacterium,10,4,3.0,3.0,4.0
+ds2_12M,complete pairs,Peptococcus,10,0,2.0,0.0,2.0
+ds2_12M,complete pairs,Enterobacter,10,3,1.0,1.0,3.0
+ds3_3M,complete pairs,[Ruminococcus]_gnavus_group,21,4,6.0,2.0,8.0
+ds3_3M,complete pairs,Megamonas,21,5,4.0,4.0,5.0
+ds3_3M,complete pairs,Lactobacillus,21,6,8.0,3.0,11.0
+ds3_3M,complete pairs,Megasphaera,21,2,1.0,1.0,2.0
+ds3_3M,complete pairs,Akkermansia,21,4,4.0,2.0,6.0
+ds3_3M,complete pairs,unassigned,21,19,18.0,16.0,21.0
+ds3_3M,complete pairs,Phascolarctobacterium,21,9,8.0,5.0,12.0
+ds3_3M,complete pairs,Veillonella,21,2,6.0,0.0,8.0
+ds3_3M,complete pairs,UCG-009,21,2,4.0,1.0,5.0
+ds3_3M,complete pairs,Fenollaria,21,1,0.0,0.0,1.0
+ds3_3M,complete pairs,Howardella,21,5,5.0,3.0,7.0
+ds3_3M,complete pairs,Cloacibacillus,21,2,1.0,1.0,2.0
+ds3_3M,complete pairs,Prevotella,21,16,17.0,16.0,17.0
+ds3_3M,complete pairs,Peptostreptococcus,21,1,0.0,0.0,1.0
+ds3_3M,complete pairs,Eisenbergiella,21,2,1.0,1.0,2.0
+ds3_3M,complete pairs,Fournierella,21,2,3.0,1.0,4.0
+ds3_3M,complete pairs,Sellimonas,21,1,1.0,1.0,1.0
+ds3_3M,complete pairs,Catenibacterium,21,0,1.0,0.0,1.0
+ds3_3M,complete pairs,Peptococcus,21,1,1.0,0.0,2.0
+ds3_3M,complete pairs,Enterobacter,21,2,1.0,0.0,3.0
+ds4_post,complete pairs,[Ruminococcus]_gnavus_group,28,1,0.0,0.0,1.0
+ds4_post,complete pairs,Megamonas,28,3,2.0,2.0,3.0
+ds4_post,complete pairs,Lactobacillus,28,9,9.0,5.0,13.0
+ds4_post,complete pairs,Megasphaera,28,6,7.0,6.0,7.0
+ds4_post,complete pairs,Akkermansia,28,6,10.0,5.0,11.0
+ds4_post,complete pairs,unassigned,28,25,19.0,18.0,26.0
+ds4_post,complete pairs,Phascolarctobacterium,28,16,15.0,14.0,17.0
+ds4_post,complete pairs,Veillonella,28,6,4.0,3.0,7.0
+ds4_post,complete pairs,UCG-009,28,1,2.0,1.0,2.0
+ds4_post,complete pairs,Fenollaria,28,3,1.0,0.0,4.0
+ds4_post,complete pairs,Howardella,28,4,3.0,1.0,6.0
+ds4_post,complete pairs,Cloacibacillus,28,1,1.0,1.0,1.0
+ds4_post,complete pairs,Prevotella,28,16,13.0,10.0,19.0
+ds4_post,complete pairs,Peptostreptococcus,28,3,2.0,1.0,4.0
+ds4_post,complete pairs,Eisenbergiella,28,6,4.0,1.0,9.0
+ds4_post,complete pairs,Fournierella,28,6,5.0,3.0,8.0
+ds4_post,complete pairs,Sellimonas,28,3,3.0,3.0,3.0
+ds4_post,complete pairs,Catenibacterium,28,10,11.0,9.0,12.0
+ds4_post,complete pairs,Peptococcus,28,1,0.0,0.0,1.0
+ds4_post,complete pairs,Enterobacter,28,1,1.0,1.0,1.0
+mao_1M,complete pairs,[Ruminococcus]_gnavus_group,45,34,31.0,26.0,39.0
+mao_1M,complete pairs,Megamonas,45,4,4.0,1.0,7.0
+mao_1M,complete pairs,Lactobacillus,45,33,32.0,24.0,41.0
+mao_1M,complete pairs,Megasphaera,45,0,0.0,0.0,0.0
+mao_1M,complete pairs,Akkermansia,45,4,6.0,2.0,8.0
+mao_1M,complete pairs,unassigned,45,45,45.0,45.0,45.0
+mao_1M,complete pairs,Phascolarctobacterium,45,10,14.0,6.0,18.0
+mao_1M,complete pairs,Veillonella,45,4,1.0,0.0,5.0
+mao_1M,complete pairs,UCG-009,45,11,9.0,5.0,15.0
+mao_1M,complete pairs,Fenollaria,45,1,1.0,0.0,2.0
+mao_1M,complete pairs,Howardella,45,2,3.0,2.0,3.0
+mao_1M,complete pairs,Cloacibacillus,45,0,1.0,0.0,1.0
+mao_1M,complete pairs,Prevotella,45,45,45.0,45.0,45.0
+mao_1M,complete pairs,Peptostreptococcus,45,17,16.0,14.0,19.0
+mao_1M,complete pairs,Eisenbergiella,45,11,18.0,8.0,21.0
+mao_1M,complete pairs,Fournierella,45,4,6.0,2.0,8.0
+mao_1M,complete pairs,Sellimonas,45,9,11.0,7.0,13.0
+mao_1M,complete pairs,Catenibacterium,45,4,3.0,2.0,5.0
+mao_1M,complete pairs,Peptococcus,45,9,12.0,5.0,16.0
+mao_1M,complete pairs,Enterobacter,45,15,16.0,6.0,25.0

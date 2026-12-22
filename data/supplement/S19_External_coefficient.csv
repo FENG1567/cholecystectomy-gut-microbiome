@@ -1,0 +1,4 @@
+cohort,k_genus,genus_sd,validation_gate,dx_reference,validation_claim,mae,mae_lo,mae_hi,pi_coverage,pi_coverage_lo,pi_coverage_hi,pi_width,bootstrap_unit
+GutBugs,0.683,0.849413953667738,paired_support_gate_passed,post_medians_restricted_to_complete_pairs,retrospective_external_cohort_reanalysis_not_prospective,0.194949936093926,0.192712229082809,0.393062865758595,1,0.956521739130435,1,3.32970269837753,"subject within arm, conditional"
+Finland,0.683,0.849413953667738,low_pair_support_descriptive_only,post_medians_restricted_to_complete_pairs,retrospective_external_cohort_reanalysis_not_prospective,0.310404600135303,,,1,,,3.32970269837753,"subject within arm, conditional"
+PREVENT_TD_PRJNA945408,0.683,0.849413953667738,paired_support_gate_passed,post_medians_restricted_to_complete_pairs,retrospective_external_cohort_reanalysis_not_prospective,0.129700183151582,0.135426447869318,0.229183616862317,1,1,1,3.32970269837753,"subject within arm, conditional"

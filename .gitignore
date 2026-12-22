@@ -1,0 +1,14 @@
+/build/
+/local_inputs/
+__pycache__/
+.venv/
+.Rhistory
+.RData
+.Renviron
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.sra
+*.rds
+*.Rds

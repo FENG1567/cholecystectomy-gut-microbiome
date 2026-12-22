@@ -1,0 +1,16 @@
+family,margin_abs_clr,status,simultaneous_boot_ci_wholly_within_margin,full_universe_denominator,frozen_target_simultaneous_ci_wholly_within_margin,frozen_target_denominator
+ds2_6M,0.5,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+ds2_6M,1.0,analytical sensitivity only; no validated clinical MCID,5,112,2,20
+ds2_6M,1.5,analytical sensitivity only; no validated clinical MCID,18,112,7,20
+ds2_12M,0.5,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+ds2_12M,1.0,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+ds2_12M,1.5,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+ds3_3M,0.5,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+ds3_3M,1.0,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+ds3_3M,1.5,analytical sensitivity only; no validated clinical MCID,19,112,7,20
+ds4_post,0.5,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+ds4_post,1.0,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+ds4_post,1.5,analytical sensitivity only; no validated clinical MCID,49,112,14,20
+mao_1M,0.5,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+mao_1M,1.0,analytical sensitivity only; no validated clinical MCID,0,112,0,20
+mao_1M,1.5,analytical sensitivity only; no validated clinical MCID,35,112,11,20

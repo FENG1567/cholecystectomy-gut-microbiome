@@ -1,0 +1,6 @@
+omitted_family,remaining_cells,holm_significant_cells,significant_genera_any_family,jaccard_vs_full_significant_genera
+ds2_6M,448,1,1,1.0
+ds2_12M,448,1,1,1.0
+ds3_3M,448,1,1,1.0
+ds4_post,448,1,1,1.0
+mao_1M,448,0,0,0.0

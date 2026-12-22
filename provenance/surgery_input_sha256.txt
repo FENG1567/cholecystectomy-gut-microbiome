@@ -1,0 +1,5 @@
+b392f4dfbcae2e3858946b215cecda1a1703fde7a76071a84bcc55dda6a297bc  work/dada2/ds1/genus_table.tsv
+c50784636c0963569b199ecae01918d72b76e0e264dfc1ee201cbb61ec0f2fdb  work/dada2/ds2/genus_table.tsv
+76d70991408895ad4980a8d34360b4055dfdb56d9d4a472b97ad309d285c31c8  work/dada2/ds3/genus_table.tsv
+55f3d7015750ea2adbc390a7f2781de76e9e2921242f747eb9801af7466c4066  work/dada2/ds4/genus_table.tsv
+fcf596e12a819a5a491069f4dd02fb987b347934bb39a55031c4d471a3f0f996  work/dada2/mao/genus_table.tsv

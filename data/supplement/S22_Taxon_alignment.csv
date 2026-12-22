@@ -1,0 +1,6 @@
+dataset,locked_named_genus_bins,locked_unassigned_category,present_named_bins,present_unassigned_category,present_locked_bins_total,missing_locked_bins_total,missing_names
+ds1_discovery,111,True,111,True,112,0,
+ds2_followup_6_12M,111,True,111,True,112,0,
+ds3_followup_3M,111,True,111,True,112,0,
+ds4_acute_followup,111,True,111,True,112,0,
+mao_followup_T1,111,True,111,True,112,0,
